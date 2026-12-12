@@ -1,5 +1,5 @@
 // The packer supplies only public names and exact release digests.
-const files = {"student.html":"a358036dd56adfc5206c9f6bb92bf71ff3ab424d8e1c08da036bbdcb076d8ead","manifest.webmanifest":"31bbe7e70d93e24ba26312267bac55df3b40e7427b79777a710c716211816f0f","icon-192.png":"6db98ad2ac36bca0e0d0edbaa2aedb7a2649caad659d43b409cc0a477214560a","icon-512.png":"e59a45f4706a45494d9fc2251454aa8f6df961b0fad4555408754838295010df"}
+const files = {"student.html":"1913c21638a03abb97e23a20f3465b06cec0a064351b1fa13bc730f8751fa79f","manifest.webmanifest":"31bbe7e70d93e24ba26312267bac55df3b40e7427b79777a710c716211816f0f","icon-192.png":"6db98ad2ac36bca0e0d0edbaa2aedb7a2649caad659d43b409cc0a477214560a","icon-512.png":"e59a45f4706a45494d9fc2251454aa8f6df961b0fad4555408754838295010df"}
 const scope = self.registration.scope
 const prefix = 'lessonlink-shell:' + scope + ':'
 const name = prefix + files['student.html']
